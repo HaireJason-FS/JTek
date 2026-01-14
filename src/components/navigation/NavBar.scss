@@ -1,0 +1,101 @@
+/* src/components/navigation/NavBar.scss */
+.jt-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--jt-bg);
+  border-bottom: 1px solid var(--jt-border);
+}
+
+.jt-nav__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.jt-nav__brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--jt-text);
+  font-weight: 700;
+}
+
+.jt-nav__logo {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--jt-primary);
+  display: inline-block;
+}
+
+.jt-nav__links {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+}
+
+.jt-nav__link {
+  text-decoration: none;
+  color: var(--jt-muted);
+  font-size: 14px;
+}
+
+.jt-nav__link:hover {
+  color: var(--jt-text);
+}
+
+.jt-nav__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.jt-nav__dropdown {
+  position: relative;
+}
+
+.jt-nav__dropbtn {
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  color: var(--jt-muted);
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.jt-nav__dropbtn:hover {
+  color: var(--jt-text);
+}
+
+.jt-nav__menu {
+  position: absolute;
+  top: 32px;
+  left: 0;
+  min-width: 180px;
+  background: var(--jt-bg);
+  border: 1px solid var(--jt-border);
+  border-radius: 10px;
+  box-shadow: var(--jt-shadow);
+  padding: 6px;
+}
+
+.jt-nav__menuitem {
+  display: block;
+  padding: 10px 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--jt-text);
+  font-size: 14px;
+}
+
+.jt-nav__menuitem:hover {
+  background: var(--jt-soft);
+}

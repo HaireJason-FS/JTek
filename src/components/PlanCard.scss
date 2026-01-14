@@ -1,0 +1,42 @@
+/* src/components/PlanCard.scss */
+.jt-card {
+  position: relative;
+  background: var(--jt-bg);
+  border: 1px solid var(--jt-border);
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: var(--jt-shadow);
+  min-height: 220px;
+  display: grid;
+  gap: 12px;
+}
+
+.jt-card__title {
+  margin: 0;
+  font-size: 18px;
+  color: var(--jt-text);
+}
+
+.jt-card__body {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--jt-muted);
+}
+
+.jt-card__btn {
+  justify-self: center;
+}
+
+.jt-card__badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  transform: rotate(-25deg);
+  background: var(--jt-text);
+  color: var(--jt-bg);
+  font-size: 10px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+}

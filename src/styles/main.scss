@@ -1,0 +1,48 @@
+/* src/styles/main.scss */
+@use "./variables";
+@use "./global";
+
+/* Home page sections */
+.jt-hero {
+  text-align: center;
+  padding: 26px 0 10px;
+}
+
+.jt-hero__title {
+  margin: 0;
+  letter-spacing: 0.8px;
+  font-size: 34px;
+}
+
+.jt-hero__sub {
+  margin: 10px auto 0;
+  max-width: 720px;
+  color: var(--jt-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.jt-hero__actions {
+  margin-top: 14px;
+  display: inline-flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.jt-plans {
+  margin-top: 22px;
+}
+
+.jt-plans__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  align-items: stretch;
+}
+
+.jt-plans__ctaRow {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
